@@ -1,6 +1,7 @@
 # Give-your-code-a-face
 Program: Grade Checker
-
+Project Overview: 
+**Live App:** https://score-spark-pass-checker.lovable.app
 Description: This project is a Grade Checker that allows users to enter the names and scores of three courses. It calculates the letter grades, individual pass/fail results, average score and overall result.
 
 How to Run the Python Program
