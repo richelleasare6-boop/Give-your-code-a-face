@@ -24,4 +24,5 @@ Test	Input scores	Python output	Lovable output	Match?
 All five tests produced matching results in Python and Lovable.
 
 Reflection
+
 I could still recognise my Python program’s grade conditions, pass/fail decisions, score validation and average calculation in the app. The app displayed the same results as Python in all five tests, including the invalid-score test. I checked this by entering the same scores in both. Lovable added the grade thresholds to the website, which I had not specifically requested. This was useful because users can see how grades are awarded. Students could use the app to check their results. Before sharing it, I would improve the instructions, test it with more users and make sure it works on different devices.
