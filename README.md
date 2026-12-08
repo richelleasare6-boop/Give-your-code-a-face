@@ -1,4 +1,6 @@
 # Give-your-code-a-face
+Name: Richelle Asare
+Cohort: A 
 Program: Grade Checker
 Project Overview: 
 **Live App:** https://score-spark-pass-checker.lovable.app
